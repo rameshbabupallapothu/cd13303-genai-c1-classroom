@@ -1,0 +1,6 @@
+uv python list
+source /voc/data/venv2/bin/activate
+python -m ipykernel install --user --name=venv2 --display-name "Python (venv2)"
+pip install "trl>=0.15.0" "transformers>=4.45.0" "accelerate>=1.0.0" --upgrade
+
+python3 -m venv ~/voc/work/.venv/bin
